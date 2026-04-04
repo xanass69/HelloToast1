@@ -76,9 +76,3 @@ Il montre comment gérer les événements et modifier l’interface en temps ré
 
 ---
 
-## 👨‍💻 Auteur
-
-Projet réalisé dans le cadre d’un TP de développement Android.
-
-![photo1.png](screenshots/photo1.png)
-![photo2.png](screenshots/photo2.png)
