@@ -74,5 +74,7 @@ Elle permet de démontrer les bases du développement Android, notamment l'inter
 Ce projet constitue une introduction aux interactions utilisateur en Android.
 Il montre comment gérer les événements et modifier l’interface en temps réel.
 
----
+<img width="1080" height="2340" alt="photo1" src="https://github.com/user-attachments/assets/a88df6e9-8dd0-48ff-954c-da631608643f" />
+<img width="173" height="356" alt="photo2" src="https://github.com/user-attachments/assets/113ef05e-3274-4a8c-b44d-cf15579d368b" />
+
 
